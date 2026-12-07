@@ -1,0 +1,5 @@
+LDA A
+OUT
+HLT
+A DAT B
+B DAT A
